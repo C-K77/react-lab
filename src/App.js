@@ -1,24 +1,21 @@
-import logo from './logo.svg';
+//import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    //LANDING PAGE
+    <div className="App"> 
+      <div style={{ backgroundColor: "white", minHeight: "50vh", padding: "10vh", color: "#2F4432"}}>
+      <h1 style={{}}>TEAM B
+      </h1>
+
+  <div style={{backgroundColor: "#2F4432", minHeight: "5vh", padding: "10vh"}}>
+    <h2 style={{color: "white"}}> Bridging the gap between innovation and comprehension on Artificial Intellegence </h2>
+
+  </div>
+  </div>
+  </div>
+    
   );
 }
 
